@@ -1,1 +1,1 @@
-Welcome to the kokkos-mpi wiki!
+Welcome to the kokkos-comm wiki!
