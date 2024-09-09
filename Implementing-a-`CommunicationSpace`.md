@@ -57,11 +57,3 @@ struct Recv<RecvView, ExecSpace, Mpi> { ... };
 
 
 
-```c++
-namespace Impl {
-template <KokkosExecutionSpace ExecSpace, KokkosView RecvView>
-struct Recv<RecvView, ExecSpace, Mpi> { ... };
-}
-
-## 
-
