@@ -1,5 +1,6 @@
 * [Home](Home)
 * [Meeting Notes](Meeting-Notes)
+  * [Sep 9 2024](Sep-9-2024)
   * [Aug 26 2024](Aug-26-2024)
   * [Aug 12 2024](Aug-12-2024)
   * [July 29 2024](July-29-2024)
