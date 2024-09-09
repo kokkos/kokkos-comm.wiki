@@ -1,5 +1,8 @@
 # Implementing a `CommunicationSpace`
 
+> [!TIP]
+> Optional information to help a user be more successful.
+
 ## Summary
 
 [\#109](https://github.com/kokkos/kokkos-comm/pull/109) introduced the concept of multiple CommunicationSpaces.
