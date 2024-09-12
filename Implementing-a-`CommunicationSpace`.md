@@ -16,7 +16,6 @@ For example, in the MPI CommunicationSpace, we define the following
 ```c++
 namespace KokkosComm {
 
-// TODO: not sure what members this thing needs
 struct Mpi {
   static int world_size() { ... }
   static int world_rank() { ... }
