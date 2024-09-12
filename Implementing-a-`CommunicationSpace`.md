@@ -76,7 +76,6 @@ struct Recv<RecvView, ExecSpace, CommSpace> {
 An async message send
 
 ```c++
-
 namespace KokkosComm::Impl {
 template <KokkosExecutionSpace ExecSpace, KokkosView SendView, CommunicationSpace CommSpace>
 struct Send<SendView, ExecSpace, CommSpace> {
@@ -85,6 +84,7 @@ struct Send<SendView, ExecSpace, CommSpace> {
   static Req<Mpi> execute(Handle<ExecSpace, Mpi> &h, const SendView &sv, int dest);
 };
 }}
+```
 
 ### `Barrier` Concept
 
