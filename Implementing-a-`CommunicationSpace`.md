@@ -58,6 +58,8 @@ struct Recv<RecvView, ExecSpace, Mpi> { ... };
 }
 ```
 
+You need to implement the following 3 things to get a new backend:
+
 ### `Recv` Concept
 
 An async message receive
