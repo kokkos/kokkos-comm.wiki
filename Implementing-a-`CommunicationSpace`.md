@@ -58,5 +58,46 @@ struct Recv<RecvView, ExecSpace, Mpi> { ... };
 }
 ```
 
+### `Recv` Concept
 
+An async message receive
 
+```c++
+namespace KokkosComm::Impl {
+template <KokkosExecutionSpace ExecSpace, KokkosView RecvView, CommunicationSpace CommSpace>
+struct Recv<RecvView, ExecSpace, CommSpace> {
+
+  // implement this to actually do the Recv
+  static Req<Mpi> execute(Handle<ExecSpace, Mpi> &h, const RecvView &rv, int src);
+};
+}}
+
+```
+
+### `Send` Concept
+
+An async message send
+
+```c++
+
+namespace KokkosComm::Impl {
+template <KokkosExecutionSpace ExecSpace, KokkosView SendView, CommunicationSpace CommSpace>
+struct Send<SendView, ExecSpace, CommSpace> {
+
+  // implement this to actually do the Send
+  static Req<Mpi> execute(Handle<ExecSpace, Mpi> &h, const SendView &sv, int dest);
+};
+}}
+
+### `Barrier` Concept
+
+A global barrier
+
+```c++
+template <KokkosExecutionSpace ExecSpace, CommunicationSpace CommSpace>
+struct Barrier {
+
+  // implement this to actually do the barrier
+  Barrier(Handle<ExecSpace, Mpi> &&h);
+};
++++
