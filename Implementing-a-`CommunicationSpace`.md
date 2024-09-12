@@ -3,7 +3,7 @@
 [\#109](https://github.com/kokkos/kokkos-comm/pull/109) introduced the concept of multiple CommunicationSpaces.
 A `CommunicationSpace` defines what Kokkos Comm actually does when you call e.g. `KokkosComm::send`.
 
-Your implementation is a struct (or other type) that represents your communication space, as well as partial specializations of another struct for each API.
+Your implementation is a set of structs (or other type) that represents your communication space and associated types (handles, requests), as well as partial specializations of different structs for each API.
 
 ## `struct` representing `CommunicationSpace`
 
@@ -29,6 +29,34 @@ struct Impl::is_communication_space<KokkosComm::Mpi> : public std::true_type {};
 
 You can see `Mpi` has two static methods, but these methods are not required.
 The main point is that the struct `Mpi` exists.
+You also need this `Impl::is_communication_space` specialization to tell KokkosComm this thing is a CommunicationSpace
+
+## `struct Handle`
+
+> [!WARNING]  
+> coming soon...
+
+```c++
+namespace KokkosComm {
+template <KokkosExecutionSpace ExecSpace, CommunicationSpace CommSpace>
+class Handle<ExecSpace, CommSpace> {
+};
+}
+```
+
+## `struct Req`
+
+> [!WARNING]  
+> coming soon...
+
+```c++
+namespace KokkosComm {
+template <CommunicationSpace CommSpace>
+class Req<CommSpace> {
+};
+}
+```
+
 
 ## `struct` Partial Specialization for each API
 
