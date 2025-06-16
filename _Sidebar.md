@@ -1,5 +1,6 @@
 * [Home](Home)
 * [Meeting Notes](Meeting-Notes)
+  * [Jun 16 2025](Jun-16-2025)
   * [Jun 02 2025](Jun-02-2025)
   * [Apr 07 2025](Apr-07-2025)
   * [Mar 24 2025](Mar-24-2025)
