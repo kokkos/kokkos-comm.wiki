@@ -1,4 +1,4 @@
-Attds: Stephen, Gabriel, Hugo, Evan, Vivek, Nicole
+**Attendees:** Stephen, Gabriel, Hugo, Evan, Vivek, Nicole
 
 ## Carried forward from last time
 
@@ -9,17 +9,17 @@ Attds: Stephen, Gabriel, Hugo, Evan, Vivek, Nicole
 
 * NCCL backend
   * Basic point-to-point tests
-    * something not quite right with google test and macos instances
-  * Try to merge before end of the month
+    * Something is not quite right with GTest and macOS instances
+  * Try to merge before the end of the month
 * Carl may have some money to work on Kokkos Comm next year
-  * Finding a couple use-cases for Kokkos Comm
+  * Finding a couple of use-cases for Kokkos Comm
   * libfabric-backed implementation rather than MPI
-  * CeXA wants to get Gysella working with Kokkos Comm
+  * CExA wants to get Gysella working with Kokkos Comm
 
 ## Round Table
 
 * Carl
-  * will fix: Kokkos Comm macOs CI
+  * will fix: Kokkos Comm macOS CI
 * Nicole
   * Tpetra integration
   * Working with Tony to see if a new grad student can join
