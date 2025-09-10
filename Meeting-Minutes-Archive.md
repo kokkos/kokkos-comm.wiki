@@ -1,5 +1,3 @@
-## KokkosComm Meeting Minutes Archive
-
 ### 2025
 
 - [September 9, 2025](2025-09-09-meeting-minutes)
