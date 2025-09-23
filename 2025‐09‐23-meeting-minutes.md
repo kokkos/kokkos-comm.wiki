@@ -13,7 +13,7 @@
 * Hugo & Gabriel
   * Setting up pre-commit checks
     * PR [#171](https://github.com/kokkos/kokkos-comm/pull/171) adds + runs pre-commit hooks on KokkosComm: **merged**
-    * PR [#171](https://github.com/kokkos/kokkos-comm/pull/171) replace linting CI workflows with a single pre-commit checks pipeline: **waiting on Carl for review before merge**
+    * PR [#172](https://github.com/kokkos/kokkos-comm/pull/172) replace linting CI workflows with a single pre-commit checks pipeline: **waiting on Carl for review before merge**
   * Also still working on NCCL PR
     * Want to have concurrent checking of NCCL and MPI in the CI
       * Rework CompileOnly workflow to support this (considering caching an image of the CUDA-enabled Open MPI build?)
