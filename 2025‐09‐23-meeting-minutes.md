@@ -11,9 +11,13 @@
   * Working on using Kokkos Comm AllReduce in Tpetra
     * Some errors before, including with linking, now hopefully resolved
 * Hugo & Gabriel
-  * Small PR for setting up pre-commit checks
+  * Setting up pre-commit checks
+    * PR [#171](https://github.com/kokkos/kokkos-comm/pull/171) adds + runs pre-commit hooks on KokkosComm: **merged**
+    * PR [#171](https://github.com/kokkos/kokkos-comm/pull/171) replace linting CI workflows with a single pre-commit checks pipeline: **waiting on Carl for review before merge**
   * Also still working on NCCL PR
-    * Want to have concurrent checking of NCCL and MPI
+    * Want to have concurrent checking of NCCL and MPI in the CI
+      * Rework CompileOnly workflow to support this (considering caching an image of the CUDA-enabled Open MPI build?)
+      * Rework of the FindNCCL CMake module to expose targets
     * PR is large (2k+ LOC), so want to split up
 
 ## Round Table
