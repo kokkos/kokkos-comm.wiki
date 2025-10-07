@@ -1,4 +1,4 @@
-**Attendees:** Hugo, Gabriel, Nicole, Evan, Vivek, Stephen
+**Attendees:** Hugo, Gabriel, Nicole, Evan, Carl, Cedric
 
 ## Carried forward from last time
 
