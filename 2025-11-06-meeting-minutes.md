@@ -1,46 +1,53 @@
-**Attendees:** Carl, Matthew, Kaelyn, Stephen, Gabriel, Patrick, Evan
+**Attendees:** Carl, Nicole, Stephen, Gabriel, Vivek, Hugo
 
 **NEXT TIME ON ZOOM**
 
 ## Carried forward from last time
 
 * Today we are still on Teams, but hope to move to HPSF Zoom soon
-  * Mailing list
-  * Linux Foundation account to see recordings, etc
-    * probably can join without an account
-  * Cedric will try to get everyone invited
-  * Kokkos project calendar: https://zoom-lfx.platform.linuxfoundation.org/meetings/kokkos-project?view=week
+  * Time seems okay
+  * Cedric will move us over to HPSF zoom at some point
+  * 11/20 meeting is week of SC, Stephen will cancel
+  * 12/4 meeting will be on Zoom hopefully
 
 ## General Topics
 
 * NCCL CI (Gabriel)
   * UBI9 Image (kind of like RHEL)
     * Carl will add NCCL to the UBI9 image as a first try
-  * Carl will merge NCCL PR, and then Gabriel will do follow-up to run tests
 
-* Meeting Time
-  * Gabriel will check with CEA, if they are free, move series to Thursdays at same time
-  * Try for Zoom next time
-  * https://zoom-lfx.platform.linuxfoundation.org/meetings/kokkos-project?view=week
-    * Navigate to the next Kokkos Comm meeting time
-    * Click on the event
-    * See the zoom info
+* NCCL
+  * https://github.com/kokkos/kokkos-comm/pull/183
+    * MPI API is in-place, while NCCL is not
+
+* US government Shutdown
+  * Sandians may or may not be working in 2 weeks
+  * Sandians may or may not be traveling to SC
+
+* SC
+  * Cedric will be there
+  * Tony, Evan, and Nicole will be there
+  * Stephen will be there if travel is allowed
 
 ## Round Table
 
 * Nicole
-  * Working to figure out what RMA stuff to work on with Kaelyn
-  * Schedule meeting with Carl & Stephen to go over Tpetra problems
-  * Working on a paper with Evan
-
-* Patrick
-  * Stream Triggering interface in MPI
-  * Functional implementation with persistent sends/recvs on Tioga (MI250X) and Tuolumne (MI300A)
-  * How could this be integrated into Kokkos Comm
-    * Stream-Triggered persistent Send/Recv
-  * Foresee (/ already experienced) problems with sharing NIC resources between multiple processes and/or communication backends
+  * https://github.com/kokkos/kokkos-comm/pull/181
+    * Allow collective communications > rank 1 as long as views are contiguous (matches Trilinos behavior)
+    * Gabriel: what does reduce / allreduce / scan mean on rank > 1 views
+    * Nicole: will revert scan changes, make the corresponding NCCL changes (remove static checks on rank)
 
 * Gabriel
-  * Presenting Kokkos Comm to internal CEA workshop in 2wks
-  * Paper on NCCL backend / benchmarks / analysis
-  * Improving CMake
+  * On vacation, probably not doing much until after SC
+  * Nothing beyond what's discussed above
+
+* Hugo
+  * Cedric said he will do the HPSF Zoom
+
+* Carl
+  * Following up about funding
+
+* Vivek
+  * Kokkos Tools + LDMS integration: 
+    * allreduce, scatter/gather collectives would be good
+  * Gabriel: latest NCCL has scatter and gather
