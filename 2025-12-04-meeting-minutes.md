@@ -17,6 +17,8 @@
 * Paper
   * Nicole & Gabriel driving the paper, everyone collaborating
     * https://www.overleaf.com/8256125128qhwmrqkkkdzb#980d10
+  * Single example with NCCL and MPI?
+    * send/recv + NCCL-supported collectives once Gabriel's PRs are merged
 
 
 ## Round Table
