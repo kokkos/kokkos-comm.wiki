@@ -3,16 +3,20 @@
 
 ## Carried forward from last time
 
-* Today we are still on Teams, but hope to move to HPSF Zoom soon
-  * Time seems okay
-  * Cedric will move us over to HPSF zoom at some point
+* linux foundation zoom meeting
+  * "this meeting is private and allows only invited participants"
+  * Try to join after the meeting ends to see if Cedric can add us
 
 ## General Topics
 
-* Outcomes from discussions at SC
+* PRs, etc
+  * Gabriel: Smallish PRs open to add non-blocking collectives to core API
+    * Carl will add SNL PR label and trigger the checks
+  * Nicole: PR to add higher-rank collectives (for Tpetra)
 
-* Paper(s)
-
+* Paper
+  * Nicole & Gabriel driving the paper, everyone collaborating
+    * https://www.overleaf.com/8256125128qhwmrqkkkdzb#980d10
 
 
 ## Round Table
