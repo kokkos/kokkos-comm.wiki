@@ -15,10 +15,17 @@
   * Nicole: PR to add higher-rank collectives (for Tpetra)
 
 * Paper
+  * CCGRID: abstract/full on the 15th
+    * may be okay with fewer results than ISC, so maybe a better
+    * Push for this one
+  * ISC: Abstract on 12th, Full on the 19th
+  * PASC: full on the 12th
   * Nicole & Gabriel driving the paper, everyone collaborating
     * https://www.overleaf.com/8256125128qhwmrqkkkdzb#980d10
   * Single example with NCCL and MPI?
     * send/recv + NCCL-supported collectives once Gabriel's PRs are merged
+    * CEA will drive converting one of the perf tests to Core API and try it out
+  * CEA will be driving the design section
 
 
 ## Round Table
