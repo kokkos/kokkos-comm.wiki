@@ -1,5 +1,9 @@
 ### 2025
 
+- [December 4, 2025](2025-12-04-meeting-minutes)
+- [November 6, 2025](2025-11-06-meeting-minutes)
+- [October 23, 2025](2025-10-23-meeting-minutes)
+- [October 7, 2025](2025-10-07-meeting-minutes)
 - [September 23, 2025](2025%E2%80%9009%E2%80%9023-meeting-minutes)
 - [September 9, 2025](2025%E2%80%9009%E2%80%9009-meeting-minutes)
 - [August 26, 2025](2025%E2%80%9008%E2%80%9026-meeting-minutes)
