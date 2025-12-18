@@ -5,6 +5,7 @@
 ## Carried forward from last time
 
 * linux foundation zoom meeting
+  * request an invite from https://zoom-lfx.platform.linuxfoundation.org/meetings/kokkos-project
   * "this meeting is private and allows only invited participants"
   * Try to join after the meeting ends to see if Cedric can add us
 
