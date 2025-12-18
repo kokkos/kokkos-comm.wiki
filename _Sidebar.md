@@ -3,6 +3,7 @@
 * [Implementing a `CommunicationSpace`](https://github.com/kokkos/kokkos-comm/wiki/Implementing-a-%60CommunicationSpace%60)
 * Meeting minutes
   * 2025
+    * [Dec 18 2025](2025-12-18-meeting-minutes)
     * [Dec 4 2025](2025-12-04-meeting-minutes)
     * [Nov 6 2025](2025-11-06-meeting-minutes)
     * [Oct 23 2025](2025-10-23-meeting-minutes)
