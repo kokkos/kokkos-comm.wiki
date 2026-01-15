@@ -8,7 +8,7 @@
 
 ## General Topics
 
-* Aiming for 0.1 release in conjuction with HPSF conferences
+* Aiming for 0.1 release in conjunction with HPSF conferences
   * TODOs
     * spack package
     * NCCL and MPI results from the same code
