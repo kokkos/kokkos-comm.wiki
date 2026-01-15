@@ -8,6 +8,8 @@
 
 ## General Topics
 
+* Kokkos Comm overview in Kokkos Team Time slot
+
 * Aiming for 0.1 release in conjunction with HPSF conferences
   * TODOs
     * spack package
