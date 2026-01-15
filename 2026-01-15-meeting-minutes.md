@@ -1,5 +1,19 @@
 **Attendees:** Carl
 
+## Towards 0.1 Release
+
+* Aim for HPSF Conferences
+   * Late February (Germany)
+   * Mid March (Chicago)
+
+* TODOs
+    - [ ] spack package (Cedric)
+    - [ ] NCCL and MPI results from the same code
+    - [ ] blog post (Carl)
+    - [ ] non-GPU-aware MPI host staging (Gabriel)
+    - [ ] evaluate documentation (Stephen)
+        - Cedric opened [\#201](https://github.com/kokkos/kokkos-comm/issues/201)
+
 ## Carried forward from last time
 
 * linux foundation zoom meeting
@@ -8,17 +22,34 @@
 
 ## General Topics
 
-* Kokkos Comm overview in Kokkos Team Time slot
-
-* Aiming for 0.1 release in conjunction with HPSF conferences
-  * TODOs
-    * spack package
-    * NCCL and MPI results from the same code
-    * blog post
+* Kokkos Comm overview in Kokkos Team Time slot (Wednesday)
+  * Present CEA slides from November
+  * Carl will miss this
   
 * PASC paper updates? (Gabriel, Nicole)
+  * Hearing back early February
+  * Camera ready would be March 20
 
 * Updates on CI dev container? (Cedric)
+  * Cedric is using it for development
+
+* Host staging capability for non-GPU-aware MPI PR
+  * waiting for reviews
+  * Not all MPIs are GPU-aware for all operations of interest
+
+* MPICH (via Spack) + CudaSpace views, exclusive scan fails
+  * SNL CI only tests Open MPI + CUDA
+     * Carl will make a container
+  * Not sure if it's an MPICH problem or something else we're doing wrong
+
+* [PR \#181](https://github.com/kokkos/kokkos-comm/pull/181)
+  * Documentation needs to explain what happens for collectives with rank > 1
 
 ## Round Table
+
+* Carl absent next time
+
+* Vivek
+    * any work on a tools connector or anything like that yet?
+    * Carl: some Kokkos Tools are MPI aware, this might be a place to start or if we could fill that use case
 
