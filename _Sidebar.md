@@ -5,6 +5,6 @@
   * 2026
     * [Jan 15 2026](2026-01-15-meeting-minutes)
   * 2025
-    * See [meeting minutes archive](https://github.com/kokkos/kokkos-comm/wiki/Meeting-Minutes-Archive)
+    * See [meeting minutes archive](https://github.com/kokkos/kokkos-comm/wiki/Meeting-Minutes-Archive#2025)
   * 2024
-    * See [meeting minutes archive](https://github.com/kokkos/kokkos-comm/wiki/Meeting-Minutes-Archive)
+    * See [meeting minutes archive](https://github.com/kokkos/kokkos-comm/wiki/Meeting-Minutes-Archive#2024)
