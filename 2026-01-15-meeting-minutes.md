@@ -1,4 +1,4 @@
-**Attendees:** Carl
+**Attendees:** Carl, Gabriel, Cedric, Hugo, Nicole, Evan, Stephen, Vivek, Matthew
 
 ## Towards 0.1 Release
 
@@ -7,18 +7,18 @@
    * Mid March (Chicago)
 
 * TODOs
-    - [ ] spack package (Cedric)
+    - [ ] Spack package recipe (Cedric)
     - [ ] NCCL and MPI results from the same code
-    - [ ] blog post (Carl)
-    - [ ] non-GPU-aware MPI host staging (Gabriel)
-    - [ ] evaluate documentation (Stephen)
+    - [ ] Blog post (Carl)
+    - [ ] Non-GPU-aware MPI host staging (Gabriel)
+    - [ ] Evaluate documentation (Stephen)
         - Cedric opened [\#201](https://github.com/kokkos/kokkos-comm/issues/201)
 
 ## Carried forward from last time
 
-* linux foundation zoom meeting
-  * request an invite from https://zoom-lfx.platform.linuxfoundation.org/meetings/kokkos-project
-  * Join sometime before / after the scheduled slot to get an invite
+* Linux Foundation Zoom meeting
+  * Request an invite from https://zoom-lfx.platform.linuxfoundation.org/meetings/kokkos-project
+  * Join sometime before/after the scheduled slot to get an invite
 
 ## General Topics
 
@@ -28,7 +28,7 @@
   
 * PASC paper updates? (Gabriel, Nicole)
   * Hearing back early February
-  * Camera ready would be March 20
+  * Camera-ready would be March 20
 
 * Updates on CI dev container? (Cedric)
   * Cedric is using it for development
@@ -47,9 +47,9 @@
 
 ## Round Table
 
-* Carl absent next time
+* Carl will be absent next time
 
 * Vivek
-    * any work on a tools connector or anything like that yet?
-    * Carl: some Kokkos Tools are MPI aware, this might be a place to start or if we could fill that use case
+    * Any work on a tools connector or anything like that yet?
+    * Carl: Some Kokkos Tools are MPI aware, this might be a place to start or if we could fill that use case
 
