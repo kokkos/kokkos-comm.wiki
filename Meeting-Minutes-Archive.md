@@ -1,3 +1,7 @@
+### 2026
+- [January 29, 2026](2026-01-29-meeting-minutes)
+- [January 15, 2026](2026-01-15-meeting-minutes)
+
 ### 2025
 - [December 18, 2025](2025-12-18-meeting-minutes)
 - [December 4, 2025](2025-12-04-meeting-minutes)
