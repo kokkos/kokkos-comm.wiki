@@ -1,4 +1,4 @@
-**Attendees:** Carl
+**Attendees:** Carl, Stephen, Evan, Nicole, Matthew
 
 ## Towards 0.1 Release
 
@@ -9,15 +9,23 @@
 * TODOs
     - [ ] Spack package recipe (Cedric)
     - [ ] NCCL and MPI results from the same code (Gabriel)
-    - [ ] Blog post (Carl)
     - [ ] Non-GPU-aware MPI host staging (Gabriel)
+    - [ ] Blog post (Carl)
     - [ ] Fixing documentation (Carl)
         - Cedric opened [\#201](https://github.com/kokkos/kokkos-comm/issues/201)
 
 ## General Topics
 
 * PASC paper updates? (Gabriel, Nicole)
-  * PASC paper finalization meeting
+  * PASC paper finalization meeting next Thu
+  * Nicole & Gabriel working in section 3.1, MPI_Isend example confused one reviewer
+  * Partitioned communication citation
+    * "Finepoints: Partitioned multithreaded MPI communication" paper may be a better citation
+  * No new SNL review needed
+
+* Kokkos Comm meeting during Tn Tech visit to SNL next week
+
+* Synchronizing our release with rest of Kokkos ecosystem (Carl to report back)
 
 ## Carried forward from last time
 
@@ -28,10 +36,6 @@
   * reworking performance tests to more closely mirror the way the unit tests work
   * some runs can happen at CEA, need to look into runs at SNL
   * Gabriel working on two build system PRs
-
-* Kokkos Comm overview in Kokkos Team Time slot (Wednesday)
-  * Present CEA slides from November
-  * Carl will miss this
   
 * Host staging capability for non-GPU-aware MPI PR
   * still in progress, prioritized after NCCL+MPI
@@ -45,8 +49,6 @@
     * For other explainers, etc probably not possible
   * [PR \#181](https://github.com/kokkos/kokkos-comm/pull/181)
   * Documentation needs to explain what happens for collectives with rank > 1
-
-
 
 * Updates on CI dev container? (Cedric)
   * waiting for build system rework from Gabriel
@@ -67,5 +69,3 @@
   * We were compiling a CUDA test when HIP was enabled - fixed
   * Adding CMake stuff to experiment with Derek Schafer's stream triggering
 
-* Gabriel
-  * Submitted talk to Kokkos HPSF community summit in Germany, condensed version of Kokkos Tea Time talk
