@@ -12,46 +12,51 @@
     - `DeepCopy` packing strategy can now handle Views of arbitrary rank
     - Collectives don't have limitations on View ranks anymore (doc specifies semantics)
     - Cleaned up Kokkos Comm traits (doc up-to-date)
+  - TODOs
+    - [ ] Test some stuff on El Dorado, just to know what works and what doesn't
+    - [ ] Tag a commit
+      - [ ] Make a GitHub release out of it
 
-* Items postponed to 0.2:
+Changelog (post 0.1)
+  - `changelog.md`, modified when we merge a PR
+    - When you open a PR, you get a number -> add a commit to your PR that adds the PR to the changelog
+
+* Items postponed to 0.2 (end of June, PASC):
+  - [ ] Non-GPU-aware MPI host staging (Gabriel)
+    - critical to have before PASC
   - [ ] Spack package recipe (Cedric)
     - better to have 0.1 released anyway before writing the recipe
   - [ ] NCCL and MPI results from the same code (Gabriel)
     - Can TN Tech open a PR for their Heat3D benchmark? + any other bench they have
-  - [ ] Non-GPU-aware MPI host staging (Gabriel)
-    - critical to have before PASC
   - [ ] Blog post (Carl)
   - [ ] Fixing documentation (Carl)
     - Cedric opened [\#201](https://github.com/kokkos/kokkos-comm/issues/201)
     - Things have been partially addressed in multiple PRs that have been merged recently
+  - [ ] miniFE port (Carl)
+  - [ ] Lulesh port (Gabriel + minions)
 
-* Aiming for PASC to do a 0.2 release?
-
-
-## Carried forward from last time
+* Synchronizing our release with the rest of the Kokkos ecosystem
+  - Nothing for us to worry about for us yet
+  - Kokkos leadership working on what coordinated releases really means
 
 * Kokkos Comm meeting during TN Tech visit to SNL in March
+  - CEA & Carl not present, so no decisions made
+  - Nicole @ SNL this summer
+  - Evan working on stream triggering
 
 * Kokkos Comm at HPSF 26
+  - Carl was not at KUG
+  - Nic Morales (Kokkos Core @ SNL) gave overview talk, generally well received
 
-* Synchronizing our release with the rest of the Kokkos ecosystem (Carl to report back)
+* External contribution for the RCCL backend
+  * Need to review
+  * Centralizes NCCL + RCCL shared patterns so we implement bindings only once
+  - A few PRs
+    - CMake
+    - GPU traits
+    - the rest?
 
-* Spack Package
-  * Prototype, no real dependencies, so pretty straightforward for now
-
-* NCCL / MPI common examples/performance tests
-  * Some runs can happen at CEA, need to look into runs at SNL
-  
-* Host staging capability for non-GPU-aware MPI PR
-  * still in progress, prioritized after NCCL+MPI
-
-* Documentation review
-  * Stephen added a checklist in \#201 that needed to be fixed or added
-  * Automatic checks for documentation updates after 0.1?
-    * Seems possible for API documentation
-      * Start with the checklist for PR that the reviewer will try to hold the author to
-      * A targeted use of GH Copilot to perform this check?
-    * For other explainers, etc probably not possible
+## Carried forward from last time
 
 * Updates on CI dev container? (Cedric)
   * Waiting for build system rework from Gabriel
@@ -65,9 +70,3 @@
 * Message in `mpi-interop` Slack channel
   * Hydro code, saw Gabriel's presentation, may have a simple use
 
-* External contribution for the RCCL backend
-  * Need to review
-  * Centralizes NCCL + RCCL shared patterns so we implement bindings only once
-
-
-## Round Table
