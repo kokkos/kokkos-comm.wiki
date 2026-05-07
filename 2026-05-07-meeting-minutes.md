@@ -1,4 +1,4 @@
-**Attendees:**
+**Attendees:** Matthew, Carl, Vivek, Evan, Nicole
 
 ## General Topics
 
@@ -50,16 +50,11 @@ Changelog (post 0.1)
 
 ## Round Table
 
-- Carl
-  - low-level API port of MiniFE is done, think about high-level next
-
 - Evan
   - stream triggered MPI + Kokkos Comm @ SNL this summer
-    - compiles on Tuolumne, at least one test not working
+    - HIP Kokkos + stream triggering on Tuolumne works in Cabana, adding in Kokkos Comm causes breakage
 
 - Nicole
-  - no specific plans for the internship yet
+  - Heat3D PR so Gabriel could look at the original Heat3D code
+    - old version of Kokkos Comm, much has changed
 
-- Gabriel
-  - Planning to engage with RCCL / NCCL generic layer external contribution
-  - Host staging for PASC
