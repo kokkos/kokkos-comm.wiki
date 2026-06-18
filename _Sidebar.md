@@ -3,6 +3,7 @@
 * [Implementing a `CommunicationSpace`](https://github.com/kokkos/kokkos-comm/wiki/Implementing-a-%60CommunicationSpace%60)
 * Meeting minutes
   * 2026
+    * [June 18 2026](2026-06-18-meeting-minutes)
     * [June 4 2026](2026-06-04-meeting-minutes)
     * [May 21 2026](2026-05-21-meeting-minutes)
     * [May 7 2026](2026-05-07-meeting-minutes)
