@@ -1,5 +1,10 @@
 # Implementing a `CommunicationSpace`
 
+> [!WARNING]
+> This page is not up to date with the current `KokkosComm::CommunicationSpace` design and specification.
+
+***
+
 [\#109](https://github.com/kokkos/kokkos-comm/pull/109) introduced the concept of multiple CommunicationSpaces.
 A `CommunicationSpace` defines what Kokkos Comm actually does when you call e.g. `KokkosComm::send`.
 
