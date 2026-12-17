@@ -1,4 +1,6 @@
 ### 2026
+
+- [December 3, 2026](2026-12-03-meeting-minutes)
 - [October 22, 2026](2026-10-22-meeting-minutes)
 - [September 24, 2026](2026-09-24-meeting-minutes)
 - [September 10, 2026](2026-09-10-meeting-minutes)
@@ -17,6 +19,7 @@
 - [January 15, 2026](2026-01-15-meeting-minutes)
 
 ### 2025
+
 - [December 18, 2025](2025-12-18-meeting-minutes)
 - [December 4, 2025](2025-12-04-meeting-minutes)
 - [November 6, 2025](2025-11-06-meeting-minutes)
